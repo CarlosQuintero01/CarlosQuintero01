@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:052e16,55:047857,100:10b981&height=210&section=header&text=Carlos%20Quintero&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Software%20Developer%20%C2%B7%20Systems%20Engineer&descSize=20&descAlignY=60&descColor=d1fae5&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:052e16,55:047857,100:10b981&height=200&section=header&text=Carlos%20Quintero&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Software%20Developer%20%C2%B7%20Systems%20Engineer&descSize=20&descAlignY=60&descColor=d1fae5&animation=fadeIn" />
 
 <div align="center">
 
