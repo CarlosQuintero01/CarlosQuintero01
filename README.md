@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1300&color=10B981&center=true&vCenter=true&width=640&lines=4%2B+years+building+web+platforms+%26+APIs;Python+%C2%B7+Django+%C2%B7+Vue.js+%C2%B7+PostgreSQL;From+database+to+deployment+%E2%80%94+end+to+end;Currently+building+Rentra+%26+Reservare+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1300&color=10B981&center=true&vCenter=true&width=640&lines=Building+web+platforms+%26+APIs;Python+%C2%B7+Django+%C2%B7+Vue.js+%C2%B7+PostgreSQL;From+database+to+deployment+%E2%80%94+end+to+end;Currently+building+Rentra+%26+Reservare+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <img src="https://komarev.com/ghpvc/?username=CarlosQuintero01&label=Profile+views&color=10b981&style=flat-square" />
 &nbsp;
@@ -20,7 +20,7 @@
 class CarlosQuintero:
     role       = "Full Stack Software Developer"
     based_in   = "Brisbane, Australia 🇦🇺  (from Colombia 🇨🇴)"
-    experience = "4+ years · web platforms, REST APIs, integrations, RPA"
+    experience = ["web platforms", "REST APIs", "integrations", "RPA"]
     studying   = "Master of Information Technology (2025 – 2027)"
     degree     = "Bachelor of Systems Engineering"
     stack      = ["Python", "Django", "Vue 3", "PostgreSQL", "Laravel", "C#"]
