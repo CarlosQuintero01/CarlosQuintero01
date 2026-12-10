@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#062a1c"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#10b981" stroke-opacity=".07"/></pattern>
+    <style>
+      .m{font-family:'Fira Code','JetBrains Mono',Consolas,monospace}
+      .l{opacity:0;animation:in .4s ease forwards}
+      .l1{animation-delay:.3s}.l2{animation-delay:.9s}.l3{animation-delay:1.3s}.l4{animation-delay:1.7s}.l5{animation-delay:2.1s}.l6{animation-delay:2.6s}
+      @keyframes in{to{opacity:1}}
+      .cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+  <rect width="1000" height="230" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="230" rx="14" fill="url(#grid)"/>
+  <rect x=".5" y=".5" width="999" height="229" rx="14" fill="none" stroke="#10b981" stroke-opacity=".5"/>
+  <rect width="1000" height="34" rx="14" fill="#161b22"/><rect y="20" width="1000" height="14" fill="#161b22"/>
+  <circle cx="24" cy="17" r="6" fill="#ff5f56"/><circle cx="44" cy="17" r="6" fill="#ffbd2e"/><circle cx="64" cy="17" r="6" fill="#27c93f"/>
+  <text x="500" y="22" text-anchor="middle" class="m" font-size="13" fill="#8b949e">carlos@brisbane: ~/contact</text>
+  <g class="m" font-size="18">
+    <text x="34" y="74" class="l l1"><tspan fill="#10b981">➜</tspan><tspan fill="#58a6ff"> ~/contact</tspan><tspan fill="#e6edf3"> ./connect.sh</tspan></text>
+    <text x="34" y="106" class="l l2"><tspan fill="#10b981">[✓]</tspan><tspan fill="#8b949e"> linkedin  </tspan><tspan fill="#e6edf3">→ linkedin.com/in/carlos-quintero-191200177</tspan></text>
+    <text x="34" y="134" class="l l3"><tspan fill="#10b981">[✓]</tspan><tspan fill="#8b949e"> email     </tspan><tspan fill="#e6edf3">→ carlos941002@hotmail.com</tspan></text>
+    <text x="34" y="162" class="l l4"><tspan fill="#10b981">[✓]</tspan><tspan fill="#8b949e"> projects  </tspan><tspan fill="#e6edf3">→ rentra.digital · reservare.com.au</tspan></text>
+    <text x="34" y="194" class="l l5" fill="#34d399">Open to opportunities in Brisbane. Let's build something together 🚀</text>
+    <text x="34" y="218" class="l l6" font-size="16"><tspan fill="#10b981">➜</tspan><tspan fill="#58a6ff"> ~/contact</tspan><tspan fill="#e6edf3"> exit </tspan><tspan class="cur" fill="#10b981">█</tspan></text>
+  </g>
+</svg>

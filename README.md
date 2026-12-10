@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:052e16,55:047857,100:10b981&height=200&section=header&text=Carlos%20Quintero&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Software%20Developer%20%C2%B7%20Systems%20Engineer&descSize=20&descAlignY=60&descColor=d1fae5&animation=fadeIn" />
+<img width="100%" src="./header.svg" alt="Carlos Quintero — Full Stack Software Developer" />
 
 <div align="center">
 
@@ -141,12 +141,13 @@ DGI is a software house building management software for the real estate sector.
 
 ## 🌐 Connect
 
+<img width="100%" src="./footer.svg" alt="./connect.sh" />
+
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-quintero-191200177)
-[![Email](https://img.shields.io/badge/Email-047857?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:carlos941002@hotmail.com)
-[![Rentra](https://img.shields.io/badge/Rentra-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rentra.digital)
+[![LinkedIn](https://img.shields.io/badge/$_linkedin-0d1117?style=for-the-badge&logo=linkedin&logoColor=10b981&labelColor=0d1117)](https://www.linkedin.com/in/carlos-quintero-191200177)
+[![Email](https://img.shields.io/badge/$_email-0d1117?style=for-the-badge&logo=microsoftoutlook&logoColor=10b981)](mailto:carlos941002@hotmail.com)
+[![Rentra](https://img.shields.io/badge/$_rentra.digital-0d1117?style=for-the-badge&logo=googlechrome&logoColor=10b981)](https://rentra.digital)
+[![Reservare](https://img.shields.io/badge/$_reservare.com.au-0d1117?style=for-the-badge&logo=googlechrome&logoColor=10b981)](https://reservare.com.au)
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:047857,100:052e16&height=110&section=footer" />
