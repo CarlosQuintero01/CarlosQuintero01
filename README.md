@@ -77,7 +77,7 @@ A public booking page for each independent provider. Clients book without an acc
 </td>
 <td width="33%" valign="top">
 
-### 🚙 [Paiva Transport](https://paivatransport.com.au)
+### 🚙 [Paiva Transport](https://paivatransportrentals.com.au)
 **Car rental website**
 
 Company website with a fleet catalogue, contact page and online booking connected to Rentra, plus branded invoices, receipts and contracts.
